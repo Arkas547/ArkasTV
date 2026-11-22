@@ -81,11 +81,6 @@ dependencies:
   path_provider: ^2.1.6
   flutter_secure_storage: ^10.3.4
 
-dependency_overrides:
-  # Only phones use brightness. This keeps the real Windows part, which talks to the monitor, out.
-  screen_brightness_windows:
-    path: packages/screen_brightness_windows
-
 dev_dependencies:
   flutter_test:
     sdk: flutter
